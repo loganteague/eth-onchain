@@ -24,7 +24,7 @@ def week_totals(daily):
     for day, burn in daily.items():
         d = monday(day)
         out[d] = out.get(d, 0) + burn    
-    return out 
+    return out
 
 def week_over_week(daily, today):
     weeks = week_totals(daily)
